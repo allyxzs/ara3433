@@ -1,0 +1,10 @@
+name: ara3433
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Squash & Melons Soil Mixer — mixes soil for squash vines by volume: compost, drainage material, base soil and cost (ARA 3433, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3433:
+    main: src/main.cr
