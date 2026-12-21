@@ -1,0 +1,33 @@
+{
+ "n": 3433,
+ "name": "Squash & Melons Soil Mixer",
+ "function": "mixes soil for squash vines by volume: compost, drainage material, base soil and cost",
+ "palette": "#facc15",
+ "layout": "pilltop",
+ "port": 34330,
+ "defaults": [
+  60.0,
+  30.0,
+  20.0,
+  0.8
+ ],
+ "result": [
+  18.0,
+  12.0,
+  30.0,
+  48.0
+ ],
+ "inputs": [
+  "Total mix (litres)",
+  "Compost (%)",
+  "Drainage material (%)",
+  "Cost per litre"
+ ],
+ "outputs": [
+  "Compost (litres)",
+  "Drainage material (litres)",
+  "Base soil (litres)",
+  "Mix cost"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><circle cx=\"60\" cy=\"66\" r=\"40\" fill=\"none\" stroke=\"#facc15\" stroke-width=\"8\"/><path d=\"M60 26 #facc1544 50 44 82 60 106 M60 26 #facc1576 50 76 82 60 106 M60 26 #facc1558 16 64 10 74 8\" fill=\"none\" stroke=\"#facc15\" stroke-width=\"5\"/></svg>"
+}
